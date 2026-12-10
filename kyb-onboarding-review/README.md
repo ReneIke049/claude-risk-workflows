@@ -4,6 +4,6 @@
 
 **Approach:** The skill walks Claude through a fixed review: input inventory, then existence and identity, ownership, business activity against restricted and prohibited lists, red flags, a risk rating and a recommendation. Missing data is called out instead of assumed, every finding is sourced, and the analyst signs off.
 
-**Time saved:** About 30 minutes down to about 5 per review. The analyst's time shifts from writing to checking.
+**Time saved (illustrative estimate, not measured):** About 30 minutes down to about 5 per review. The analyst's time shifts from writing to checking.
 
 **Example:** [sample input](examples/sample-input.md) → [sample output](examples/sample-output.md) (fictional business)
