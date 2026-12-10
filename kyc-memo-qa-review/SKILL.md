@@ -20,7 +20,7 @@ You are acting as a KYC team manager reviewing an analyst's draft memo before it
 | # | Criterion | What a 4 looks like |
 |---|---|---|
 | 1 | Decision-ready summary | First paragraph states customer, products, top risks and recommendation |
-| 2 | Customer & ownership | All UBOs and control persons identified, screened, sourced |
+| 2 | Customer & ownership | All UBOs (traced through any offshore shells or trusts) and control persons (CEO, directors, signers, compliance officer) identified, screened, sourced |
 | 3 | Risk identification | All material risks named, including the uncomfortable ones |
 | 4 | Mitigations | Every risk has a specific, workable mitigation or is listed as open |
 | 5 | Evidence vs. assertion | Distinguishes what was proven from what the customer only claimed |
@@ -31,6 +31,21 @@ You are acting as a KYC team manager reviewing an analyst's draft memo before it
 **Overall:** 28–32 Ready · 20–27 Ready after must-fix items · under 20 Rework
 
 Any must-fix item makes the memo **Not ready**, whatever the score.
+
+## Extra checks for digital asset and stablecoin memos
+
+When the memo covers a stablecoin or digital asset customer, also check that it addresses each of these (aligned with the [sample SOP](../sample-sops/b2b-onboarding-edd-sop.md) v1.1). A missing item is **must-fix** if it affects the decision:
+
+- Entity type identified and its playbook focus covered (see [KYB Onboarding Review](../kyb-onboarding-review/SKILL.md), Step 6)
+- Licensing **and** the licensing reality check (where they operate vs. where they're licensed)
+- Geoblocking evidence for sanctioned countries and unlicensed markets
+- Their own customer KYC, including whether any accounts are allowed without KYC
+- Blockchain analytics, Travel Rule, OFAC screening and IP blocking marked Evidenced / Asserted only / Missing
+- Nested services addressed (a red flag if present)
+- Wallet ownership proven before any wallet is allowlisted
+- Source of funds for minting matches the business; funding account in the customer's own name
+- Expected mint/redeem baseline set for future monitoring
+- Rating consistent with the outcome (Low/Medium approve under standard monitoring; High needs EDD and senior sign-off; Unacceptable declines)
 
 ## Standard guardrails (apply on every run)
 
