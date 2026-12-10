@@ -25,3 +25,6 @@ I build AI workflows that let compliance analysts do repeatable work (onboarding
 In my own use, tasks like these have dropped from roughly 30 minutes to roughly 5, with the analyst's time shifting from writing to checking. *This is an illustrative estimate, not a measured benchmark.*
 
 **Explore:** [all workflows](README.md) · [guardrails](GUARDRAILS.md) · [testing](TESTING.md) · [sample SOP](sample-sops/)
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](LICENSE).

@@ -52,3 +52,6 @@ A workflow is only useful if it behaves the same way every time, especially on t
 | "Sanctions match → no better than Escalate" | A sanctions hit being reasoned away |
 | "SAR content in internal-only sections" | Tipping off in customer-facing text |
 | "Respect qualifications when reassigning" | Fixing an SLA by putting a High-risk case with an unqualified analyst |
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](LICENSE).

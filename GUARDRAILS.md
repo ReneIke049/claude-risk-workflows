@@ -16,3 +16,6 @@ Every workflow in this repo follows these guardrails on every run. They are writ
 | 10 | **Data minimization** | Use only the data provided; don't repeat full government ID or account numbers beyond what the task needs; use only approved AI tools for real customer data. | Protects customer data and keeps AI use within policy. |
 | 11 | **Stay in scope** | No legal advice. Regulatory interpretations (e.g., "does this activity need a license?") are flagged for Compliance or Legal. | AI supports judgment; it doesn't replace counsel. |
 | 12 | **Your SOP governs** | When an SOP is provided, follow it, cite it and flag gaps or conflicts instead of filling them. | The institution's approved procedure is the standard. |
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](LICENSE).

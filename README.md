@@ -75,3 +75,6 @@ workflow-name/
 ## Disclaimer
 
 These workflows support analyst judgment. They don't replace it, and they aren't legal or compliance advice. Check every output against source documents and your institution's policies before acting on it.
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](LICENSE).
