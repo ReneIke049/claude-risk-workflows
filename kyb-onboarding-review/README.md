@@ -15,11 +15,14 @@
 | Unacceptable | Decline; SAR referral if anything suspicious turned up |
 
 ## Examples (fictional)
+
+Examples 0, 1 and 2 are full memos in the skill's output template, including an SOP alignment table for 1 and 2. Case studies 3 to 8 are condensed reviews that show how the decision changes by entity type.
+
 | # | Entity | Type | Rating → outcome | Files |
 |---|---|---|---|---|
 | 0 | Supplement seller on free-trial subscriptions | Merchant (card program) | High → Escalate | [input](examples/sample-input.md) → [output](examples/sample-output.md) |
-| 1 | Pocketline: consumer wallet app on a sponsor-bank program | Fintech / neobank / wallet | Medium → Approve with conditions | [case study](examples/case-studies/01-fintech-wallet-app.md) |
-| 2 | Meridian Merchant Services: lets merchants accept stablecoins | Payment processor | High → Escalate for EDD | [case study](examples/case-studies/02-payment-processor.md) |
+| 1 | Pocketline: consumer wallet app on a sponsor-bank program | Fintech / neobank / wallet | Medium → Approve with conditions | [full memo](examples/case-studies/01-fintech-wallet-app.md) |
+| 2 | Meridian Merchant Services: lets merchants accept stablecoins | Payment processor | High → Escalate for EDD | [full memo](examples/case-studies/02-payment-processor.md) |
 | 3 | Harbor State Bank: cross-border settlement | Bank | Low → Approve | [case study](examples/case-studies/03-bank.md) |
 | 4 | Andes Remit: U.S.–Latin America remittances | Remittance | High → Escalate for EDD | [case study](examples/case-studies/04-remittance.md) |
 | 5 | Kestrel Point Capital: offshore master fund | Institutional investor | Medium → Approve with conditions | [case study](examples/case-studies/05-institutional-fund.md) |
