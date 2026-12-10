@@ -55,12 +55,12 @@ Wallets 1 and 2: ownership proven by signed message (SOP 6.D5) and screened clea
 ## Open risks / RFIs
 1. Source of wealth for Dana Ruiz (SOP 6.F3)
 2. Ownership proof and screening for wallet 3 before allowlisting (SOP 6.D5, 6.D2, 6.G3)
-4. Compliance walkthrough with Brightway's BSA officer (SOP 6.E8)
-3. Closure evidence for the open audit finding
+3. Compliance walkthrough with Brightway's BSA officer (SOP 6.E8)
+4. Closure evidence for the open audit finding
 
 ## Conditions of approval
-- **Before activation:** items 1, 2 and 4 complete and clear
-- Allowlist only screened wallets (SOP 6.G3)
+- **Before activation:** items 1, 2 and 3 complete and clear
+- Allowlist only wallets with proven ownership and clear screening (SOP 6.G3)
 - Quarterly payout volume by corridor for the first year
 - Audit finding closure evidence within 90 days
 - 12-month periodic review (SOP 7)
