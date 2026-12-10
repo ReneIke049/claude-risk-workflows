@@ -175,3 +175,6 @@ Required for exchanges, OTC desks, wallet providers, payment companies and any c
 | GENIUS Act FinCEN/OFAC final rule for PPSIs | Update Section 2 and the program from MSB to PPSI obligations; review the sanctions program for secondary-market and smart-contract requirements; confirm technical ability to block, freeze and reject transactions under lawful orders |
 | FinCEN AML/CFT program modernization rule | Align risk assessment and "effective program" language |
 | State and foreign regulatory changes | Review license checks and counterparty VASP requirements |
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](../LICENSE).
