@@ -1,5 +1,7 @@
 # Claude Risk Workflows
 
+> 📄 **New here? Start with [How I Built These AI Workflows](HOW-I-BUILT-THESE.md)**, a one-page overview of the approach. See also the [Guardrails Standard](GUARDRAILS.md) and [Testing & Refinement](TESTING.md).
+
 AI workflows for fintech, digital asset and banking risk and compliance, built as [Claude](https://claude.ai) skills.
 
 Built by **Rene Ike**, a Senior Risk Analyst with 9+ years in BSA/AML, KYC/KYB, fraud operations and card issuance risk. These workflows take repeatable analyst and manager tasks (onboarding and EDD, risk acceptance memos, memo QA, periodic reviews, alert triage, case write-ups, credit decisions) and turn them into structured, consistent and auditable outputs. A person still makes every decision.
