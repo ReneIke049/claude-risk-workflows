@@ -6,4 +6,8 @@
 
 **Time saved:** A first draft in minutes instead of hours, so the analyst spends their time on judgment and follow-up RFIs.
 
-**Example:** [sample input](examples/sample-input.md) → [sample output](examples/sample-output.md) (fictional OTC desk requesting stablecoin mint/redeem access)
+## Examples (fictional)
+| # | Customer | Outcome | Files |
+|---|---|---|---|
+| 1 | OTC desk requesting stablecoin mint/redeem; young AML program, US licensing question | Approve with conditions | [input](examples/sample-input.md) → [output](examples/sample-output.md) |
+| 2 | Offshore wallet app with direct sanctioned-entity and mixer exposure, undisclosed owners | Decline | [input](examples/sample-input-2.md) → [output](examples/sample-output-2.md) |
