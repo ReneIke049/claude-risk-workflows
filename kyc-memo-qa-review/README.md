@@ -6,4 +6,8 @@
 
 **Time saved:** About 30 minutes down to about 5 per memo review, with more consistent feedback across the team.
 
-**Example:** [sample input](examples/sample-input.md) → [sample output](examples/sample-output.md) (fictional draft memo with gaps)
+## Examples (fictional)
+| # | Memo | Result | Files |
+|---|---|---|---|
+| 1 | LatAm payments fintech: wrong license status, missing 25% owner, unsupported "robust AML program" | Rework (14/32) | [input](examples/sample-input.md) → [output](examples/sample-output.md) |
+| 2 | Seafood importer paying suppliers in stablecoins: strong memo, minor edits | Ready (29/32) | [input](examples/sample-input-2.md) → [output](examples/sample-output-2.md) |
