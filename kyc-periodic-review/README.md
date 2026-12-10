@@ -4,7 +4,7 @@
 
 **Approach:** The skill has Claude compare *then vs. now* across ownership, licenses, business model, activity and on-chain exposure, showing the math on every activity change. It checks each prior condition as Met / Not met / Not verifiable, re-rates the customer with reasons, refreshes the expected-activity profile, and keeps SAR history in an internal-only section.
 
-**Time saved:** About 30 minutes down to about 5 for the first draft, with a consistent structure across the review cycle.
+**Time saved (illustrative estimate, not measured):** About 30 minutes down to about 5 for the first draft, with a consistent structure across the review cycle.
 
 ## Examples (fictional)
 | # | Customer | Trigger | Outcome | Files |
