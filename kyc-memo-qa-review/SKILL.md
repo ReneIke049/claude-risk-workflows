@@ -100,3 +100,6 @@ When an SOP is provided, add this section to the output just before the decision
 ## Coaching note
 <2–4 sentences: the one habit that would most improve this analyst's memos>
 ```
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](../LICENSE).
