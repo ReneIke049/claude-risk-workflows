@@ -104,3 +104,6 @@ When an SOP is provided, add this section to the output just before the decision
 ## Draft SAR narrative — INTERNAL / CONFIDENTIAL
 ## Open questions
 ```
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](../LICENSE).
