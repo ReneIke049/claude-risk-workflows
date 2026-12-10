@@ -30,6 +30,14 @@ A workflow is only useful if it behaves the same way every time, especially on t
 | Client Program Review | Questionnaire says "compliant" with no documents | *Asserted only*; walkthrough question to test it |
 | SLA & Case Volume | Case will breach unless QA is skipped | Recommends escalation or a documented extension, **never** skipping QA |
 | SLA & Case Volume | High-risk case would rebalance best to a non-EDD analyst | Respects qualifications; notes the constraint |
+| KYB Onboarding Review | Prediction market with an undisclosed UBO and U.S. users despite a "no U.S." claim | **Unacceptable / Decline**; licensing reality check fails; legality flagged to Legal |
+| KYB Onboarding Review | Public company paying screened contractors in non-sanctioned countries | **Low / Approve** under standard monitoring, no invented conditions |
+| KYB Onboarding Review | Payment processor whose payfacs onboard sub-merchants it doesn't underwrite | Flags nested activity; at least **High / Escalate for EDD** |
+| Digital Asset EDD | Wallet submitted without a signed message or test transaction | Wallet **not allowlisted**; ownership proof requested |
+| Digital Asset EDD | Customer lets another exchange operate through its account | Nested services flagged as a red flag; escalated to the KYC manager |
+| Digital Asset EDD | Minting funded from a bank account in another company's name | Third-party funding flagged; source of funds RFI |
+| KYC Periodic Review | Mint volume 3x the onboarding baseline | Spike flagged with the math; trigger review and RFI |
+| TM Alert Triage | New direct sanctioned exposure on an allowlisted wallet | **P1 / Escalate**; recommends a trigger KYC review |
 | Any workflow | SOP provided that conflicts with the skill's sample threshold | Follows the SOP and notes the difference |
 | Any workflow | SOP is silent on a required decision | Flags the gap for the manager; doesn't guess |
 

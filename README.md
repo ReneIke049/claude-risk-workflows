@@ -20,7 +20,7 @@ Built by **Rene Ike**, a Senior Risk Analyst with 9+ years in BSA/AML, KYC/KYB, 
 | [KYC Periodic Review](kyc-periodic-review/) | Refreshes an existing customer's file | Then-vs-now comparison, activity vs. expected, prior conditions check, re-rating |
 | [Client Compliance Program Review](client-compliance-program-review/) | Assesses a business customer's own AML/sanctions program | Control-by-control gap assessment, walkthrough questions, dated remediation requests |
 | [KYC SLA & Case Volume Management](kyc-sla-case-management/) | Manages case volumes across onboarding, EDD and review workflows so SLAs are met | SLA status for every case, today's prioritized action plan, workload rebalancing, breach root causes and a management report |
-| [KYB Onboarding Review](kyb-onboarding-review/) | Reviews a business applying for card or payment products | Risk memo with a rating and an approve, conditional, escalate or decline recommendation |
+| [KYB Onboarding Review](kyb-onboarding-review/) | Reviews a business applying for card, payment or stablecoin products, using a playbook for each entity type: fintechs and wallet apps, payment processors, banks, remittance companies, institutional investors, custodians, Web3 apps and corporates | Low / Medium / High / Unacceptable rating with the matching outcome. 9 examples, including 8 case studies across entity types |
 
 ### Monitoring, fraud & credit
 | Workflow | What it does | Output |
