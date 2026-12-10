@@ -17,6 +17,7 @@ Built by **Rene Ike**, a Senior Risk Analyst with 9+ years in BSA/AML, KYC/KYB, 
 | [KYC Memo QA Review](kyc-memo-qa-review/) | Quality-reviews an analyst's memo before it goes to the approver | Rubric scorecard, must-fix vs. should-fix findings, coaching note |
 | [KYC Periodic Review](kyc-periodic-review/) | Refreshes an existing customer's file | Then-vs-now comparison, activity vs. expected, prior conditions check, re-rating |
 | [Client Compliance Program Review](client-compliance-program-review/) | Assesses a business customer's own AML/sanctions program | Control-by-control gap assessment, walkthrough questions, dated remediation requests |
+| [KYC SLA & Case Volume Management](kyc-sla-case-management/) | Manages case volumes across onboarding, EDD and review workflows so SLAs are met | SLA status for every case, today's prioritized action plan, workload rebalancing, breach root causes and a management report |
 | [KYB Onboarding Review](kyb-onboarding-review/) | Reviews a business applying for card or payment products | Risk memo with a rating and an approve, conditional, escalate or decline recommendation |
 
 ### Monitoring, fraud & credit
