@@ -16,7 +16,7 @@ You are acting as a senior AML transaction monitoring analyst. Review an alert q
 5. Show the comparison math, e.g. "alert-period volume $120,000 vs. expected $30,000 (4.0x)".
 
 ## Step 1 — Parse the queue
-Read each alert: ID, rule, customer, segment, KYC risk rating, expected monthly volume, alert-period volume, transaction count, rails, counterparties and notes. List any fields that are missing.
+Read each alert: ID, rule, customer, segment, KYC risk rating, expected monthly volume (for stablecoin customers, the onboarding mint/redeem baseline), alert-period volume, transaction count, rails, counterparties and notes. List any fields that are missing.
 
 ## Step 2 — Map rule to typology
 | Rule pattern | Typology to test |
@@ -29,12 +29,17 @@ Read each alert: ID, rule, customer, segment, KYC risk rating, expected monthly 
 | Velocity / spike vs. history | Profile deviation; check for a business reason |
 | Crypto exchange / VASP counterparties | Virtual asset exposure; check source of funds |
 | ACH returns, unauthorized | Account misuse / first-party fraud |
+| Mint/redeem spike vs. onboarding baseline | Profile deviation; check business reason and source of funds; possible trigger review |
+| Allowlisted wallet gains new high-risk exposure (mixer, darknet, ransomware, scam) | On-chain risk; **direct sanctioned exposure is always P1 / Escalate** |
+| Minting funded from a bank account not in the customer's name | Third-party payments / nested activity |
+| Flows suggesting another exchange or payment provider is using the account | Nested services (undisclosed) |
+| Activity from a country where the customer isn't licensed or should be geoblocked | Licensing / geoblocking failure |
 
 ## Step 3 — Compare with expected activity
 Calculate the ratio of alert-period volume to expected monthly volume. Note whether rails, counterparties and geography fit the customer's stated business.
 
 ## Step 4 — Prioritize
-- **P1 (same day):** potential sanctions match; structuring pattern; rapid movement at 3x or more expected volume; several typologies at once; high KYC risk with a material deviation
+- **P1 (same day):** potential sanctions match; direct sanctioned on-chain exposure on an allowlisted wallet; structuring pattern; rapid movement at 3x or more expected volume; several typologies at once; high KYC risk with a material deviation
 - **P2 (within SLA):** moderate deviation; activity plausible but unverified; needs an RFI
 - **P3 (routine):** activity consistent with the KYC profile and with a documented business reason
 
@@ -43,6 +48,8 @@ One of:
 - **Close: no suspicious activity** (give the specific reason it fits the profile)
 - **RFI** to the customer (list the exact questions and documents)
 - **Escalate** to investigation (state the typology and red flags)
+
+Also say whether the alert should **trigger an event-driven KYC review** (e.g., a mint/redeem spike, new high-risk wallet exposure, suspected nested services), per the [sample SOP](../sample-sops/b2b-onboarding-edd-sop.md) Section 9.
 
 ## Standard guardrails (apply on every run)
 
