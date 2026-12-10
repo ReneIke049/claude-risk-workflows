@@ -3,6 +3,7 @@
 *Fictional example output. Sample SLA rules applied (no SOP provided).*
 
 **Headline:** 2 cases breached and 5 at risk. Team capacity is sufficient; the problem is distribution: one analyst holds 3 of the 4 High/EDD onboardings, 2 cases are unassigned, and QA is a bottleneck.
+
 **Open cases:** 14 · **Breached:** 2 · **At risk:** 5 · **On track:** 6 · **Paused:** 1
 
 ## Today's action plan
