@@ -1,13 +1,15 @@
 # Customer Risk Acceptance Memo — Brightway Pay Inc.
 
-**Recommendation:** Approve with conditions (activation held until 2 SOP steps are completed) · **Residual risk:** Medium
-**Requested products:** Stablecoin mint/redeem, payouts API · **Review cycle:** 12 months (SOP 7, High risk)
+**Recommendation:** Approve with conditions. Activation is held until 4 outstanding SOP steps are complete (3 open items; see "Open risks / RFIs").
+**SOP risk rating:** High. This rating governs approval authority, EDD and the 12-month review cycle (SOP 7).
+**Residual risk after mitigations:** Medium. This describes the risk left once conditions are met; it does not lower the rating or the review cycle.
+**Requested products:** Stablecoin mint/redeem, payouts API · **Review cycle:** 12 months (set by the High SOP rating)
 **Approver:** BSA/AML Officer (SOP 7) · **Prepared:** 2026-12-09 · **Status:** Draft for approver
 
 *Fictional example output, run against the sample SOP.*
 
 ## Executive summary
-Brightway Pay is a licensed U.S. payouts platform (FinCEN MSB, 38 state licenses) requesting about $12M a month to pay contractors in the Philippines, India and Colombia on behalf of about 300 business clients. Ownership, licensing and the customer's own AML program are well evidenced, and screened wallets show no high-risk exposure. It is rated High under the SOP because of nested payouts into higher-risk corridors. Three steps the SOP requires are not yet done: source of wealth for the CEO/UBO, ownership proof and screening for the third wallet, and the compliance walkthrough the SOP now requires for High-risk payment companies with nested exposure. Recommend approval with conditions once those are complete.
+Brightway Pay is a licensed U.S. payouts platform (FinCEN MSB, 38 state licenses) requesting about $12M a month to pay contractors in the Philippines, India and Colombia on behalf of about 300 business clients. Ownership, licensing and the customer's own AML program are well evidenced, and screened wallets show no high-risk exposure. Under the SOP it is rated **High** because of nested payouts into higher-risk corridors, so it needs EDD, BSA/AML Officer approval and a yearly review. After the mitigations and conditions below, the **residual risk is Medium**. Four SOP steps are not yet done, grouped into three open items: source of wealth for the CEO/UBO (6.F3); ownership proof and screening for wallet 3 (6.D5, 6.D2); and the compliance walkthrough required for High-risk payment companies with nested exposure (6.E8). Recommend approval with conditions once those are complete.
 
 ## Customer & use case
 - B2B payouts for marketplaces and staffing firms; payees are contractors in PH, IN, CO (Source: application)
@@ -52,6 +54,14 @@ Wallets 1 and 2: ownership proven by signed message (SOP 6.D5) and screened clea
 | AML program | Medium | Well evidenced; 1 open audit finding | Low |
 | On-chain | Medium | 2 of 3 wallets clean; third pending | Low (after screening) |
 
+## How the ratings fit together
+| Rating | Value | What it decides |
+|---|---|---|
+| SOP risk rating (inherent, before mitigations) | **High** | Approval authority (BSA/AML Officer), EDD and CRA memo, **12-month review cycle** (SOP 7) |
+| Residual risk (after mitigations and conditions) | **Medium** | How much risk the approver is accepting; the intensity of ongoing monitoring |
+
+The SOP rating governs the review cycle. A Medium residual risk does **not** move the customer to the 2-year Medium cycle; only a re-rating at a periodic or trigger review can change it.
+
 ## Open risks / RFIs
 1. Source of wealth for Dana Ruiz (SOP 6.F3)
 2. Ownership proof and screening for wallet 3 before allowlisting (SOP 6.D5, 6.D2, 6.G3)
@@ -93,7 +103,7 @@ Wallets 1 and 2: ownership proven by signed message (SOP 6.D5) and screened clea
 | 6.F5 Senior analyst QA | Pending | Before submission |
 | 7 Approval authority | Met | Routed to BSA/AML Officer |
 
-**Deviations from SOP:** none proposed. Activation is held until 6.D2, 6.D5, 6.E8 and 6.F3 are complete, rather than requesting an exception.
+**Deviations from SOP:** none proposed. Activation is held until the 4 outstanding steps (6.D2, 6.D5, 6.E8 and 6.F3) are complete, rather than requesting an exception.
 
 **SOP gaps or conflicts for the manager:**
 1. SOP 7 sets review cycles by rating but doesn't say whether conditions (e.g., quarterly corridor reporting) are tracked by KYC or Transaction Monitoring. Recommend assigning an owner.
