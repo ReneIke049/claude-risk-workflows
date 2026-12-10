@@ -11,7 +11,7 @@ Built by **Rene Ike**, a Senior Risk Analyst with 9+ years in BSA/AML, KYC/KYB, 
 ### KYC, EDD & compliance operations
 | Workflow | What it does | Output |
 |---|---|---|
-| [Digital Asset EDD — Customer Risk Acceptance](digital-asset-edd-risk-acceptance/) | Enhanced due diligence on high-risk B2B customers (exchanges, OTC desks, VASPs, stablecoin users) | Decision-ready risk acceptance memo with an inherent → residual risk matrix, open risks and conditions |
+| [Digital Asset EDD — Customer Risk Acceptance](digital-asset-edd-risk-acceptance/) | Enhanced due diligence on high-risk B2B customers (exchanges, OTC desks, VASPs, stablecoin users) | Decision-ready risk acceptance memo with an inherent → residual risk matrix, open risks and conditions. 3 examples: approve with conditions, decline, and a run against an SOP |
 | [KYC Memo QA Review](kyc-memo-qa-review/) | Quality-reviews an analyst's memo before it goes to the approver | Rubric scorecard, must-fix vs. should-fix findings, coaching note |
 | [KYC Periodic Review](kyc-periodic-review/) | Refreshes an existing customer's file | Then-vs-now comparison, activity vs. expected, prior conditions check, re-rating |
 | [Client Compliance Program Review](client-compliance-program-review/) | Assesses a business customer's own AML/sanctions program | Control-by-control gap assessment, walkthrough questions, dated remediation requests |
@@ -24,6 +24,18 @@ Built by **Rene Ike**, a Senior Risk Analyst with 9+ years in BSA/AML, KYC/KYB, 
 | [Fraud Case Summary](fraud-case-summary/) | Turns raw case data into an investigation summary | Timeline, typology, loss, disposition and a draft SAR narrative |
 | [Credit Limit Increase Review](credit-limit-increase-review/) | Reviews a business's request for a higher credit line | Credit memo with metrics, a policy check and a decision |
 
+## Runs on your SOPs
+
+Every workflow is built to follow **your institution's procedures**, not just its own sample defaults. Give a workflow your SOP, desk guide or policy along with the case, and it will:
+
+- Use your steps, thresholds, required documents, risk-rating criteria, escalation paths, SLAs and approval authorities
+- Follow your SOP where it differs from the skill, and note the difference
+- Cite the SOP section behind each decision, e.g. `(SOP 6.D3)`
+- Check the case against every required step and produce an **SOP alignment** table: Met / Not met / Not evidenced / N/A
+- Flag where the SOP is silent, ambiguous or conflicts with BSA/AML, OFAC or other requirements, instead of guessing
+
+See the [sample SOP](sample-sops/), a fictional B2B onboarding, EDD and ongoing due diligence SOP for a payment stablecoin issuer, mapped to the BSA, CDD Rule, MSB SAR rules, Travel Rule, OFAC virtual currency guidance, FATF R.15/16 and the GENIUS Act proposed rules. [Example 3 of the Digital Asset EDD workflow](digital-asset-edd-risk-acceptance/examples/sample-output-3.md) shows a full run against it.
+
 ## Responsible AI: how these workflows stay defensible
 
 Using AI in compliance only works if the output holds up to QA, audit and examiners. Every workflow is built around the same controls:
@@ -35,7 +47,7 @@ Using AI in compliance only works if the output holds up to QA, audit and examin
 - **Math shown.** Volumes, ratios, losses and limits are calculated with the formula visible.
 - **Hard stops.** Potential sanctions matches or direct illicit on-chain exposure can never get a better outcome than Escalate.
 - **Confidentiality built in.** SAR content is kept in internal-only sections and out of anything customer-facing.
-- **Configurable policy.** Thresholds and restricted lists are clearly marked samples, to be replaced by the institution's approved policy.
+- **Your SOP governs.** Sample thresholds and lists are clearly marked; when an SOP is provided, its requirements replace them and every step is checked against it.
 
 ## How to use
 
@@ -47,8 +59,10 @@ workflow-name/
 ├── README.md         # problem, approach, time saved
 └── examples/
     ├── sample-input.md
-    └── sample-output.md
+    └── sample-output.md   # several workflows have 2–3 example sets
 ```
+
+- **With your SOP:** provide your SOP or policy alongside the case data; the workflow applies it and adds an SOP alignment table.
 
 - **As a skill:** add the folder to Claude as a skill. Claude then uses it whenever you ask for that kind of review.
 - **Without skills:** paste the contents of `SKILL.md` into a Claude Project's instructions, then paste in your case data.
