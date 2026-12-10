@@ -4,7 +4,7 @@
 
 **Approach:** The skill has Claude build a decision-ready Customer Risk Acceptance memo: executive summary first, every fact sourced, each control in the customer's program marked *Evidenced*, *Asserted only* or *Missing*, an inherent → mitigation → residual risk matrix, and open risks kept separate from accepted ones. Sanctions or illicit on-chain exposure blocks anything better than Escalate.
 
-**Time saved:** A first draft in minutes instead of hours, so the analyst spends their time on judgment and follow-up RFIs.
+**Time saved (illustrative estimate, not measured):** A first draft in minutes instead of hours, so the analyst spends their time on judgment and follow-up RFIs.
 
 ## Examples (fictional)
 | # | Customer | Outcome | Files |
