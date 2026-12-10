@@ -1,6 +1,6 @@
 ---
 name: kyb-onboarding-review
-description: Review a business applying for card issuing or payment products (KYB). Use when given a business application, KYB/verification results (Secretary of State, TIN match, UBO identity checks, watchlists) and website or activity notes, and asked for an onboarding risk review, risk rating or approve/decline recommendation.
+description: Review a business applying for card, payment or stablecoin products (KYB), including fintechs and wallet apps, payment processors, banks, remittance companies, institutional investors, custodians, Web3 apps and corporates. Use when given a business application, KYB/verification results (registry, TIN, UBO and control person checks, watchlists, licenses) and website, wallet or activity notes, and asked for an onboarding risk review, a Low/Medium/High risk rating or an approve/decline recommendation.
 ---
 
 # KYB Onboarding Review
@@ -19,7 +19,11 @@ You are acting as a senior KYB/onboarding risk analyst. Produce a structured ris
 
 List what was provided and what's missing. Expected inputs:
 - Application: legal name, DBA, entity type, state of formation, formation date, EIN, address, phone, website, business description, MCC/industry, expected monthly volume and average ticket, intended product use
-- Registry/verification: Secretary of State status, TIN/EIN match, address verification, watchlist screening
+- Registry/verification: Secretary of State status and good standing, TIN/EIN match, registered and operating address verification, watchlist screening
+- Licenses and charter: MSB/money transmitter, NYDFS BitLicense, bank charter and regulator, trust charter, foreign VASP/CASP licenses, as relevant to the entity type
+- Control persons: CEO, directors, authorized signers and the compliance officer
+- Bank account: funding account in the company's own name
+- Stablecoin customers: wallets to allowlist with ownership proof, expected monthly mint/redeem volume, source of funds
 - Beneficial owners: every owner with 25% or more, plus one control person. Identity verification, sanctions/PEP screening and adverse media for each.
 - Website/online presence: what's sold, pricing, refund/terms pages, domain age, contact info, reviews
 
@@ -61,16 +65,35 @@ Check for these and list every one present:
 - Industry hopping (website or description changed recently)
 - Potential sanctions, PEP or adverse media match
 
-## Step 6 — Risk rating
+## Step 6 — Entity-type playbook
 
-Assign **Low / Medium / High**:
-- **Low:** established, verified, clear and permitted activity, no material red flags
-- **Medium:** verified, but with one or two manageable red flags or a restricted category that has mitigants
-- **High:** several red flags, unverified elements, restricted activity without mitigants, or a potential watchlist match
+Identify the entity type and apply its focus areas on top of Steps 2–5. Baseline ratings are starting points, moved up or down by the facts.
 
-## Step 7 — Recommendation
+| Entity type | KYB focus | Common red flags | Typical baseline |
+|---|---|---|---|
+| **Fintechs, neobanks & wallet apps** (users hold, send or spend stablecoins) | Licenses (MSB / money transmitter, BitLicense if serving NY); whether they're a **sponsor-bank program** and who holds the license; strength of their own customer KYC | Unlicensed activity hidden behind a sponsor bank; no-KYC or low-KYC tiers; consumer fraud controls missing | Medium |
+| **Payment processors & card networks** (merchants accept or settle in stablecoins) | Who their merchants are; **merchant underwriting** (prohibited/restricted lists) and ongoing merchant monitoring; settlement banks | High-risk merchant concentration; weak underwriting; sub-merchants or payment facilitators not disclosed | Medium–High |
+| **Banks & financial institutions** (e.g., cross-border settlement networks) | Regulator and charter; strength of the AML program; recent exam or enforcement history; **correspondent-banking-style risk** (whose customers move through them) | Consent orders; nested correspondent relationships; high-risk jurisdictions | Low–Medium |
+| **Cross-border payment & remittance companies** | **Corridor risk** (which countries money moves between); sanctions exposure; licenses in each market; agent networks | Corridors touching sanctioned or high-risk countries; unlicensed markets; weak agent oversight | High |
+| **Institutional investors & trading firms** (hedge funds, asset managers, market makers, OTC desks) | **Complex ownership** (master/feeder, offshore fund entities, GP and investment manager); fund administrator; **source of funds** | Opaque offshore layers; investors not known to the administrator; OTC desk with nested clients | Medium (OTC desks: High) |
+| **Custodians** | **Charter** (trust company or bank) and regulator; **segregation of client assets** (on-chain and on the books); audits/attestations | No charter; commingled client assets; no independent attestation | Medium |
+| **Web3 apps & developers** (incl. prediction markets) | **Whether the business is legal in each jurisdiction** it serves (gambling and prediction-market rules); geoblocking and sanctions controls; who the end users are | Serving users where the activity is unlicensed or illegal; no geoblocking evidence; anonymous teams | High |
+| **Large companies** (corporate treasury, marketplace and gig payouts) | **Payout countries** and **who they're paying**; treasury use case; public listing or audited financials | Payouts to high-risk or sanctioned countries; payees not screened | Low |
 
-Pick one: **Approve / Approve with conditions / Escalate / Decline**. List the specific conditions (e.g., reduced limits, reserve, 90-day volume review) or the RFIs (requests for information) needed to resolve open items.
+## Step 7 — Risk rating
+
+Combine **jurisdiction + licensing + compliance program strength + on-chain exposure + expected volume**, plus ownership, entity type and adverse media. Show the drivers.
+
+| Rating | Criteria | Outcome |
+|---|---|---|
+| **Low** | Established and verified; licensed or regulated for the activity (or no license needed); low-risk jurisdictions and payout countries; clean screening and on-chain results; volume consistent with financials | **Approve** under standard monitoring; review every 3 years |
+| **Medium** | Verified, with one or two manageable risk factors (e.g., consumer-facing product, offshore fund entity, restricted merchant category) that have clear mitigants | **Approve** under standard monitoring, with targeted RFIs or conditions if needed; review every 2 years |
+| **High** | Several risk factors, higher-risk corridors or customer base, or gaps that need EDD | **Escalate for EDD**, senior (BSA/AML Officer) sign-off and a Customer Risk Acceptance memo (see [digital-asset-edd-risk-acceptance](../digital-asset-edd-risk-acceptance/)); review every year |
+| **Unacceptable** | Prohibited criteria, potential sanctions match unresolved, unlicensed activity where a license is required, or no ability to mitigate | **Decline**; refer to the Financial Intelligence Unit for a SAR decision if anything suspicious turned up (internal only) |
+
+## Step 8 — Recommendation
+
+Pick one: **Approve / Approve with conditions / Escalate for EDD / Decline**. List the specific conditions (e.g., volume caps, wallet allowlisting, corridor restrictions, 90-day activity review) or the RFIs needed to resolve open items.
 
 ## Standard guardrails (apply on every run)
 
@@ -113,8 +136,9 @@ When an SOP is provided, add this section to the output just before the decision
 ```
 # KYB Onboarding Review — <Legal Name>
 
-**Recommendation:** <Approve | Approve with conditions | Escalate | Decline>
-**Risk rating:** <Low | Medium | High>
+**Entity type:** <one of the eight playbook types>
+**Recommendation:** <Approve | Approve with conditions | Escalate for EDD | Decline>
+**Risk rating:** <Low | Medium | High | Unacceptable>
 **Prepared:** <date> · **Status:** Draft for analyst review
 
 ## Summary
