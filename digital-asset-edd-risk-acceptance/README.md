@@ -11,3 +11,4 @@
 |---|---|---|---|
 | 1 | OTC desk requesting stablecoin mint/redeem; young AML program, US licensing question | Approve with conditions | [input](examples/sample-input.md) → [output](examples/sample-output.md) |
 | 2 | Offshore wallet app with direct sanctioned-entity and mixer exposure, undisclosed owners | Decline | [input](examples/sample-input-2.md) → [output](examples/sample-output-2.md) |
+| 3 | U.S. payouts platform with nested exposure, **run against the [sample SOP](../sample-sops/b2b-onboarding-edd-sop.md)**: SOP alignment table, 2 steps not met, 2 SOP gaps flagged | Approve with conditions | [input](examples/sample-input-3.md) → [output](examples/sample-output-3.md) |
