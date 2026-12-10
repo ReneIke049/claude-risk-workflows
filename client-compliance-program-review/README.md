@@ -6,4 +6,8 @@
 
 **Time saved:** About 30 minutes down to about 5 to prepare for a walkthrough or write it up.
 
-**Example:** [sample input](examples/sample-input.md) → [sample output](examples/sample-output.md) (fictional crypto payments partner)
+## Examples (fictional)
+| # | Client | Assessment | Files |
+|---|---|---|---|
+| 1 | Crypto payments platform: no withdrawal screening, no transaction sanctions screening, alert backlog | Adequate with gaps | [input](examples/sample-input.md) → [output](examples/sample-output.md) |
+| 2 | MiCA-authorized EU exchange: mature program, minor execution gaps | Adequate (close to Strong) | [input](examples/sample-input-2.md) → [output](examples/sample-output-2.md) |
