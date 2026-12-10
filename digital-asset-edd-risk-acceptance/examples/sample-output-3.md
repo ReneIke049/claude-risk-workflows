@@ -1,10 +1,10 @@
 # Customer Risk Acceptance Memo — Brightway Pay Inc.
 
-**Recommendation:** Approve with conditions. Activation is held until 4 outstanding SOP steps are complete (open items 1 to 3 under "Open risks / RFIs"; item 4, the audit finding, is a post-approval condition and doesn't hold up activation).
-**SOP risk rating:** High. This rating governs approval authority, EDD and the 12-month review cycle (SOP 7).
-**Residual risk after mitigations:** Medium. This describes the risk left once conditions are met; it does not lower the rating or the review cycle.
-**Requested products:** Stablecoin mint/redeem, payouts API · **Review cycle:** 12 months (set by the High SOP rating)
-**Approver:** BSA/AML Officer (SOP 7) · **Prepared:** 2026-12-09 · **Status:** Draft for approver
+- **Recommendation:** Approve with conditions. Activation is held until 4 outstanding SOP steps are complete (open items 1 to 3 under "Open risks / RFIs"; item 4, the audit finding, is a post-approval condition and doesn't hold up activation).
+- **SOP risk rating:** High. This rating governs approval authority, EDD and the 12-month review cycle (SOP 7).
+- **Residual risk after mitigations:** Medium. This describes the risk left once conditions are met; it does not lower the rating or the review cycle.
+- **Requested products:** Stablecoin mint/redeem, payouts API · **Review cycle:** 12 months (set by the High SOP rating)
+- **Approver:** BSA/AML Officer (SOP 7) · **Prepared:** 2026-12-09 · **Status:** Draft for approver
 
 *Fictional example output, run against the sample SOP.*
 
