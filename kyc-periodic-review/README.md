@@ -6,4 +6,8 @@
 
 **Time saved:** About 30 minutes down to about 5 for the first draft, with a consistent structure across the review cycle.
 
-**Example:** [sample input](examples/sample-input.md) → [sample output](examples/sample-output.md) (fictional payments company with activity drift)
+## Examples (fictional)
+| # | Customer | Trigger | Outcome | Files |
+|---|---|---|---|---|
+| 1 | Cross-border payments company: undisclosed new owner, 2.8x volume, new corridors | Scheduled | Escalate, Medium → High | [input](examples/sample-input.md) → [output](examples/sample-output.md) |
+| 2 | Investment adviser settling a tokenized fund: adverse media on a former CFO | Event-driven | Retain, Low → Low | [input](examples/sample-input-2.md) → [output](examples/sample-output-2.md) |
