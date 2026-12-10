@@ -1,0 +1,9 @@
+# Digital Asset EDD — Customer Risk Acceptance Memo
+
+**Problem:** Onboarding a high-risk B2B customer (an exchange, OTC desk, VASP or fintech using stablecoins) means pulling together corporate documents, UBO checks, licenses, the customer's own AML program and blockchain analytics into one memo an approver can sign. Memos often bury the key risks, list risks without mitigations, or treat a questionnaire answer as proof of a working control.
+
+**Approach:** The skill has Claude build a decision-ready Customer Risk Acceptance memo: executive summary first, every fact sourced, each control in the customer's program marked *Evidenced*, *Asserted only* or *Missing*, an inherent → mitigation → residual risk matrix, and open risks kept separate from accepted ones. Sanctions or illicit on-chain exposure blocks anything better than Escalate.
+
+**Time saved:** A first draft in minutes instead of hours, so the analyst spends their time on judgment and follow-up RFIs.
+
+**Example:** [sample input](examples/sample-input.md) → [sample output](examples/sample-output.md) (fictional OTC desk requesting stablecoin mint/redeem access)
