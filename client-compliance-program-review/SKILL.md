@@ -17,18 +17,25 @@ You are acting as a KYC/compliance manager reviewing a business customer's own A
 
 ## Control areas
 
-| Area | What good looks like |
-|---|---|
-| Governance | Qualified, dedicated BSA/AML officer; board oversight; risk assessment refreshed yearly |
-| Policies & procedures | Written, approved, current, matched to the actual business |
-| Customer due diligence | Risk-based KYC/KYB, UBO collection, EDD for high risk, periodic refresh |
-| Sanctions | Screening of customers and transactions, geo-blocking/IP controls, list updates |
-| Transaction monitoring | Rules fit the typologies of the business; alerts worked within SLA; tuning documented |
-| Blockchain analytics (if digital assets) | Wallet screening at deposit and withdrawal; exposure thresholds; escalation |
-| Travel Rule (if digital assets) | Solution in place for qualifying transfers; counterparty VASP due diligence |
-| Reporting | SAR/STR decisioning and filing process; recordkeeping |
-| Training | Annual, role-based, tracked |
-| Independent testing | Independent audit at least every 12–18 months; findings tracked to closure |
+Aligned with the [sample SOP](../sample-sops/b2b-onboarding-edd-sop.md), Stages B and E. For VASPs, this review is the most important part of due diligence.
+
+| Area | What good looks like | Red flags |
+|---|---|---|
+| Governance | Named, qualified BSA/AML officer (résumé; full-time for material volume); board oversight; risk assessment refreshed yearly | Compliance officer doubles as CEO/CFO; no board reporting |
+| Policies & procedures | Written, approved, current, matched to the actual business | Undated or generic policy |
+| Licensing & operating footprint | Licenses cover the activity in every market served (U.S.: FinCEN MSB, state MTLs, NYDFS BitLicense for New York; outside the U.S.: local VASP/CASP license, e.g., MiCA). **Reality check:** where they actually operate matches where they are licensed | Users, marketing or app availability in markets without a license (the Binance/OKX lesson) |
+| Geoblocking | Evidence (configuration or demo) that sanctioned countries **and unlicensed markets** are blocked at signup and by IP | Policy only, no evidence; sessions from blocked markets |
+| Their own customer KYC | Risk-based KYC/KYB with UBO collection and EDD; **no accounts or activity without KYC** | No-KYC accounts, or KYC only above a high threshold |
+| Sanctions | OFAC screening of users and transactions, daily list updates, **IP blocking** | Onboarding-only screening; no transaction screening |
+| Transaction monitoring | Rules fit the business typologies; alerts worked within SLA; tuning documented | Alert backlog; rules not matched to the business |
+| Blockchain analytics | Wallet screening (e.g., Chainalysis, TRM, Elliptic) on **deposits and withdrawals**, with exposure thresholds and escalation | Inbound-only screening, or none |
+| Travel Rule | Sends and receives originator/beneficiary data on qualifying transfers; counterparty VASP due diligence | "Evaluating vendors" or "compliant" with no evidence |
+| Nested services | Other exchanges, VASPs or payment providers are **not** allowed to operate through the account, or each is fully diligenced and approved | Any undisclosed nested activity (**red flag**) |
+| Reporting | SAR/STR decisioning and filing process; recordkeeping | No documented process |
+| Training | Annual, role-based, tracked to completion | Low completion; no role-based content |
+| Independent testing | Independent audit or testing at least every 12–18 months; findings tracked to closure | No audit; old open findings |
+
+**Mandatory escalations:** undisclosed nested services, a licensing reality-check mismatch, or missing sanctions/geoblocking controls go to the KYC manager before any rating, and the internal view must say whether the relationship can continue.
 
 ## Standard guardrails (apply on every run)
 
@@ -76,7 +83,7 @@ When an SOP is provided, add this section to the output just before the decision
 
 ## Summary
 ## Control assessment
-| Area | Status | Evidence | Gap | Severity |
+| Area | Status (Evidenced / Asserted only / Missing) | Evidence | Gap | Severity |
 ## Walkthrough questions (to test controls)
 ## Remediation requests (customer-facing)
 | # | Request | Due date |
