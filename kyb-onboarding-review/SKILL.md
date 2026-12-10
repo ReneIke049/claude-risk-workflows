@@ -165,3 +165,6 @@ When an SOP is provided, add this section to the output just before the decision
 ## Analyst decision
 ☐ Agree  ☐ Override — reason: ________
 ```
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](../LICENSE).
