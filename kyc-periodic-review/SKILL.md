@@ -16,13 +16,13 @@ You are acting as a senior KYC analyst refreshing an existing customer's file. T
 5. Don't mention SAR filings in anything that could reach the customer. Internal SAR/alert history goes in an internal-only section.
 
 ## Step 1 — Review trigger
-Scheduled (risk-based cycle) or event-driven (adverse media, ownership change, alert volume, license change, product change).
+Scheduled (risk-based cycle) or event-driven. Use the cycles and trigger list in "Review cycles & triggers" below.
 
 ## Step 2 — Profile changes
-Legal name, address, ownership/UBOs, control persons, directors, licenses, business model and products. Re-screen every party (sanctions, PEP, adverse media).
+Work through the full "Then-vs-now checklist" below. Re-screen every party (sanctions, PEP, adverse media).
 
 ## Step 3 — Activity vs. expected
-Volume, transaction count, corridors/countries, counterparties, products used, and on-chain exposure compared with the onboarding profile. Flag unexplained growth, new geographies, new counterparty types, and changes in on-chain risk categories.
+Volume (including mint/redeem against the onboarding baseline), transaction count, corridors/countries, counterparties, products used, and on-chain exposure on every allowlisted wallet, compared with the onboarding profile. Flag unexplained growth, new geographies, new counterparty types, and changes in on-chain risk categories.
 
 ## Step 4 — Monitoring history
 Alerts in the period and dispositions, RFIs and how quickly the customer responded, and (internal only) any SARs filed.
@@ -32,6 +32,37 @@ Check each condition from the last approval.
 
 ## Step 6 — Re-rating and recommendation
 New risk rating with reasons for any change. **Retain / Retain with conditions / Escalate / Exit**, plus the next review date, refreshed expected-activity profile and any RFIs.
+
+## Review cycles & triggers
+
+Sample defaults, aligned with the [sample SOP](../sample-sops/b2b-onboarding-edd-sop.md) Section 9. A provided SOP overrides them.
+
+- **Scheduled:** High risk every year; Medium every 2 years; Low every 3 years. Set the next date from the **new** rating.
+- **Event-driven (trigger) review** within 10 business days of: ownership or control change; a new country or market; adverse news; an enforcement action or license loss; **unusual mint/redeem spikes** against the onboarding baseline; a new product; a SAR filing; new high-risk exposure on an allowlisted wallet.
+
+## Then-vs-now checklist
+
+Check every item. Mark each **Unchanged / Changed / Not verified**, with the source.
+
+| Area | What to re-verify |
+|---|---|
+| Legal existence | Good standing, registered and operating address |
+| Ownership | Org chart to every UBO at 25%+; any new offshore shells, trusts or nominees |
+| Control persons | CEO, directors, authorized signers, compliance officer; IDV for anyone new |
+| People history | New adverse media; any link to failed or penalized crypto firms |
+| Screening | Sanctions (incl. 50% Rule), PEP and adverse media for the entity and all parties |
+| Licensing | Licenses still active and covering the activity (FinCEN MSB, state MTLs, NYDFS BitLicense, local VASP/CASP such as MiCA); new enforcement actions |
+| Licensing reality check | Where they actually operate and serve users still matches where they are licensed |
+| Geoblocking | Evidence still current for sanctioned countries and unlicensed markets |
+| Business model | Same business, customers, countries and reason for using the stablecoin |
+| Expected activity | Actual mint/redeem volume vs. the onboarding baseline; flag spikes (show the math) |
+| Source of funds | Minting still funded from the expected sources, consistent with the business |
+| Bank & fiat side | Funding account still in the company's own name; no third-party payments |
+| Allowlisted wallets | Ownership proven for every wallet (new wallets need a signed message or test transaction); re-screen all for mixer, darknet, sanctioned, ransomware and scam exposure |
+| Compliance program (VASPs) | AML officer, policy, audit and training current; still no accounts without KYC; blockchain analytics and Travel Rule in place; sanctions and IP blocking; **no new nested services** |
+| Prior conditions | Each condition of approval: Met / Not met / Not verifiable |
+
+**Outcome rules:** a new potential sanctions match, new direct sanctioned on-chain exposure, or an enforcement action means **Escalate**. Undisclosed nested services, a licensing reality-check mismatch, or an allowlisted wallet without proven ownership must be resolved before the customer is retained at its current rating. If anything suspicious turned up, refer it to the Financial Intelligence Unit for a SAR decision (internal section only).
 
 ## Standard guardrails (apply on every run)
 
@@ -80,7 +111,7 @@ When an SOP is provided, add this section to the output just before the decision
 
 ## Summary
 ## Profile changes
-| Area | At last review | Now | Change? | Source |
+| Area (per checklist) | At last review | Now | Unchanged / Changed / Not verified | Source |
 ## Screening refresh
 ## Activity vs. expected
 | Measure | Expected | Actual | Ratio / change |
