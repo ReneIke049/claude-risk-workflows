@@ -101,3 +101,6 @@ When an SOP is provided, add this section to the output just before the decision
 ## Approver
 ☐ Approve as recommended  ☐ Modify — new limit: ____  ☐ Decline
 ```
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](../LICENSE).
