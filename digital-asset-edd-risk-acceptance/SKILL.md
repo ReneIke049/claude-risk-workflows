@@ -36,6 +36,26 @@ For each risk area (jurisdiction, ownership, product/service, customer base, on-
 ## Step 7 — Recommendation
 **Approve / Approve with conditions / Escalate / Decline**, the overall residual risk rating, conditions (e.g., volume caps, wallet allowlisting, enhanced monitoring, accelerated periodic review), and the review cycle.
 
+## Applying your SOPs
+
+If the user provides SOPs, procedures, desk guides or policies, they govern this workflow:
+
+1. **Read them first.** Use the SOP's steps, thresholds, required documents, risk-rating criteria, escalation paths, SLAs and approval authorities in place of any sample values in this skill.
+2. **The SOP wins.** Where the SOP and this skill differ, follow the SOP and note the difference in the output.
+3. **Cite it.** Reference the SOP section behind each required step, threshold or decision, e.g. `(SOP 6.D3)`.
+4. **Check every required step.** Compare the case with each step the SOP requires for this customer type and risk level. List anything not done or not evidenced in the file.
+5. **Don't fill gaps.** If the SOP is silent, ambiguous, or conflicts with policy or regulation (e.g., BSA/AML, OFAC, Travel Rule requirements), flag it for the manager instead of guessing.
+6. **No SOP provided?** Use this skill's sample defaults and say so in the output.
+
+When an SOP is provided, add this section to the output just before the decision / sign-off block:
+
+```
+## SOP alignment — <SOP name, version>
+| SOP step / requirement | Status (Met / Not met / Not evidenced / N/A) | Evidence or gap |
+**Deviations from SOP:** <none, or each one with reason and who must approve the exception>
+**SOP gaps or conflicts:** <none, or each one for the manager>
+```
+
 ## Output template
 
 ```
