@@ -29,6 +29,14 @@ Built by **Rene Ike**, a Senior Risk Analyst with 9+ years in BSA/AML, KYC/KYB, 
 | [Fraud Case Summary](fraud-case-summary/) | Turns raw case data into an investigation summary | Timeline, typology, loss, disposition and a draft SAR narrative |
 | [Credit Limit Increase Review](credit-limit-increase-review/) | Reviews a business's request for a higher credit line | Credit memo with metrics, a policy check and a decision |
 
+### Payments risk: disputes & portfolio monitoring
+| Workflow | What it does | Output |
+|---|---|---|
+| [Chargeback & Dispute Response](chargeback-dispute-response/) | Reviews a card chargeback for a merchant on a payments platform: reason code, evidence against what the code requires, fight-or-accept decision | Evidence matrix (Evidenced / Asserted only / Missing), Fight / Accept / Escalate recommendation with decision reason codes, draft rebuttal with exhibits, merchant prevention note and audit log. 3 examples: a medspa case to fight, a salon case to accept, and a Visa Compelling Evidence 3.0 case run against an SOP |
+| [Portfolio Risk Monitoring](portfolio-risk-monitoring/) | Monthly review of a merchant portfolio. A Python script calculates dispute, fraud, refund, approval, loss, growth and prepaid-exposure metrics against thresholds; Claude explains the patterns behind them | Leadership risk posture summary with emerging risks, recommended actions and owners, plus a metrics report with the math shown. 2 examples: sample thresholds, and a run against a monitoring policy with a portfolio limit breach |
+
+The two workflows connect: the dispute workflow decides each case on its own evidence and sends merchant-level warning signs (such as a spike in disputes) to portfolio monitoring as a Risk referral.
+
 ## Runs on your SOPs
 
 Every workflow is built to follow **your institution's procedures**, not just its own sample defaults. Give a workflow your SOP, desk guide or policy along with the case, and it will:
@@ -40,6 +48,10 @@ Every workflow is built to follow **your institution's procedures**, not just it
 - Flag where the SOP is silent, ambiguous or conflicts with BSA/AML, OFAC or other requirements, instead of guessing
 
 See the [sample SOP](sample-sops/), a fictional B2B onboarding, EDD and ongoing due diligence SOP for a payment stablecoin issuer, mapped to the BSA, CDD Rule, MSB SAR rules, Travel Rule, OFAC virtual currency guidance, FATF R.15/16 and the GENIUS Act proposed rules. [Example 3 of the Digital Asset EDD workflow](digital-asset-edd-risk-acceptance/examples/sample-output-3.md) shows a full run against it.
+
+The payments workflows have their own fictional sample procedures, mapped to public Visa and Mastercard rules:
+- [Card Dispute Management SOP](chargeback-dispute-response/sop/sample-disputes-sop.md): response timeframes, evidence by reason code, Visa Compelling Evidence 3.0, approval limits, health-data minimization and Risk referral triggers. Example 3 of the dispute workflow runs against it.
+- [Merchant Portfolio Monitoring Policy](portfolio-risk-monitoring/policy/sample-monitoring-policy.md): Visa VAMP and Mastercard ECP obligations, internal thresholds below network levels, portfolio limits, required responses and approval authority. Example 2 of the portfolio workflow runs against it.
 
 ## Responsible AI: how these workflows stay defensible
 
