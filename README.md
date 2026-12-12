@@ -22,7 +22,7 @@ Built by **Rene Ike**, a Senior Risk Analyst with 9+ years in BSA/AML, KYC/KYB, 
 | [KYC SLA & Case Volume Management](kyc-sla-case-management/) | Manages case volumes across onboarding, EDD and review workflows so SLAs are met | SLA status for every case, today's prioritized action plan, workload rebalancing, breach root causes and a management report |
 | [KYB Onboarding Review](kyb-onboarding-review/) | Reviews a business applying for card, payment or stablecoin products, using a playbook for each entity type: fintechs and wallet apps, payment processors, banks, remittance companies, institutional investors, custodians, Web3 apps and corporates | Low / Medium / High / Unacceptable rating with the matching outcome. 9 examples, including 8 case studies across entity types |
 
-### Monitoring, fraud & credit
+### Transaction monitoring
 | Workflow | What it does | Output |
 |---|---|---|
 | [TM Alert Triage](tm-alert-triage/) | Prioritizes a transaction monitoring alert queue | P1–P3 queue plus a disposition note for each alert |
