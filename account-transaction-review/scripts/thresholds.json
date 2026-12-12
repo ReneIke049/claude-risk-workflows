@@ -1,0 +1,17 @@
+{
+  "_note": "SAMPLE thresholds for illustration only. Replace with the values in your transaction monitoring SOP. The $10,000 cash figure reflects the federal Currency Transaction Report threshold; everything else is an internal sample value.",
+  "volume_vs_expected_pct": {"watch": 125, "flag": 150},
+  "cash_reporting_threshold_usd": 10000,
+  "structuring_band_usd": {"low": 8000, "high": 9999.99},
+  "structuring_min_count": 3,
+  "cash_aggregation_days": 3,
+  "pass_through_days": 3,
+  "pass_through_match_min_pct": 85,
+  "pass_through_flag_pct": 50,
+  "new_counterparty_value_flag_pct": 25,
+  "round_amount_unit_usd": 1000,
+  "round_amount_flag_pct": 60,
+  "round_amount_min_count": 5,
+  "unexpected_country_flag_usd": 10000,
+  "unexpected_rail_flag_usd": 10000
+}

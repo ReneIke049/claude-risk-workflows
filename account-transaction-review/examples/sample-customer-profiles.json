@@ -1,0 +1,75 @@
+{
+  "_note": "Fictional customers for illustration. Expected activity comes from onboarding (KYB) and the last periodic review.",
+  "customers": {
+    "C1001": {
+      "name": "Northline Logistics LLC",
+      "entity_type": "LLC",
+      "business": "Freight brokerage: arranges truckload shipping between US shippers and US carriers",
+      "naics": "488510",
+      "website": "northlinelogistics.example",
+      "location": {
+        "city": "Elizabeth",
+        "state": "NJ",
+        "country": "US"
+      },
+      "cards": "Fuel card for one company vehicle; chip and PIN",
+      "onboarded": "2024-03",
+      "risk_rating": "Medium",
+      "expected_monthly_in_usd": 160000,
+      "expected_monthly_out_usd": 140000,
+      "expected_rails": [
+        "ACH",
+        "card"
+      ],
+      "expected_countries": [
+        "US"
+      ],
+      "cash_expected": false,
+      "expected_counterparties": "Inbound: US shippers paying freight invoices. Outbound: US trucking carriers, fuel cards.",
+      "review_start": "2026-09",
+      "review_end": "2026-11",
+      "baseline_months": [
+        "2026-06",
+        "2026-07",
+        "2026-08"
+      ],
+      "alert": "TM-ALT-88213: Rapid movement of funds; inbound wires from new parties followed by outbound international wires"
+    },
+    "C2002": {
+      "name": "Bright Path Dental Supply Inc",
+      "entity_type": "Corporation",
+      "business": "Wholesale distributor of dental instruments and consumables to US dental practices",
+      "naics": "423450",
+      "website": "brightpathdental.example",
+      "location": {
+        "city": "Columbus",
+        "state": "OH",
+        "country": "US"
+      },
+      "cards": "Business debit card ending 4417 for local purchases (Ohio) and a few online suppliers",
+      "onboarded": "2022-09",
+      "risk_rating": "Low",
+      "expected_monthly_in_usd": 90000,
+      "expected_monthly_out_usd": 60000,
+      "expected_rails": [
+        "ACH",
+        "card",
+        "wire"
+      ],
+      "expected_countries": [
+        "US",
+        "DE"
+      ],
+      "cash_expected": false,
+      "expected_counterparties": "Inbound: US dental practices (ACH and card). Outbound: US suppliers by ACH; German instrument manufacturer by wire a few times a year.",
+      "review_start": "2026-09",
+      "review_end": "2026-11",
+      "baseline_months": [
+        "2026-06",
+        "2026-07",
+        "2026-08"
+      ],
+      "alert": "TM-ALT-88407: Monthly inbound volume above 150% of expected activity"
+    }
+  }
+}
