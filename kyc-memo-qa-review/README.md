@@ -4,7 +4,7 @@
 
 **Approach:** The skill has Claude score a draft memo against an 8-point rubric, check facts against the case file, split findings into must-fix vs. should-fix, and write respectful coaching feedback with example rewrites. The manager reviews and sends it. Over time the scorecards show which habits each analyst needs to work on, and where team training should focus.
 
-**Time saved (illustrative estimate, not measured):** About 30 minutes down to about 5 per memo review, with more consistent feedback across the team.
+**Time saved:** Checking each memo drops from lengthy manual work to a quick review, with more consistent feedback across the team.
 
 ## Examples (fictional)
 | # | Memo | Result | Files |
