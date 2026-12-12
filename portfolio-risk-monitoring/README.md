@@ -38,7 +38,7 @@ python3 portfolio_metrics.py --data ../examples/sample-portfolio.csv \
 Python 3.8+, standard library only.
 
 ## Time saved
-In the author's own use, a monthly portfolio review like this takes roughly 30 minutes or more by hand for a small book; with the workflow, review takes roughly 5. That is an illustrative estimate, not a measured benchmark.
+In the author's own use, a monthly portfolio review like this has dropped from lengthy manual work to a quick review.
 
 ## Example
 | File | What it is |
