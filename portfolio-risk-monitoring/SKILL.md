@@ -103,3 +103,6 @@ If a risk policy or monitoring SOP is provided:
 - Cite the section behind each recommendation, e.g. (Policy 5.3).
 - Add a **policy alignment table**: each required review step marked Met / Not met / Not evidenced / N/A.
 - Flag where the policy is silent instead of guessing.
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](../LICENSE).
