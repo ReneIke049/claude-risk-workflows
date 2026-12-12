@@ -112,7 +112,7 @@ These are problems with **this case**:
 - **Possible sanctions or law-enforcement involvement** mentioned anywhere in the inputs.
 
 ## Risk referral (does not block the case decision)
-These are problems with **the merchant**, not this case. Decide the case on its own evidence, then add a **Risk referral** line to the decision log so the portfolio monitoring team reviews the merchant:
+These are problems with **the merchant**, not this case. Decide the case on its own evidence, then add a **Risk referral** line to the decision log so the merchant risk monitoring team reviews the merchant:
 - Disputes this month are well above the merchant's usual level (for example, more than double the prior 6-month monthly average)
 - The merchant's dispute ratio is at or above your SOP's watch threshold
 - The merchant is new (under 6 months) and has prepaid packages or memberships outstanding

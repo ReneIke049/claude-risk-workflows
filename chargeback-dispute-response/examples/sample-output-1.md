@@ -88,7 +88,7 @@ Hard stops checked: Case-level fraud signals [N] · Fabricated/altered evidence 
 Sensitive health data excluded from rebuttal: Yes (treatment notes and photos removed)
 Risk referral: Yes. 8 disputes in November vs. 3 in the prior 5 months
   (3 ÷ 5 = 0.6 per month; 8 is more than double). Merchant also holds
-  prepaid package balances. Refer to portfolio monitoring.
+  prepaid package balances. Refer to merchant risk monitoring.
 SOP applied: Sample defaults
 Confidence: High. All required elements are backed by system records, not merchant statements.
 Human review required: Yes

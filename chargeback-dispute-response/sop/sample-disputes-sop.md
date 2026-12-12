@@ -110,7 +110,7 @@ Every response must have:
 ## 10. Risk referral (merchant-level signals)
 **10.1** Decide the case on its own evidence, then refer the merchant to Payments Risk when any of these apply:
 - a) Disputes this month exceed **2×** the merchant's prior 6-month monthly average **and** total at least 3
-- b) The merchant's monthly dispute ratio is at or above the Watch level in the Portfolio Monitoring Policy (PMP-001)
+- b) The merchant's monthly dispute ratio is at or above the Watch level in the Merchant Risk Monitoring Policy (PMP-001)
 - c) The merchant has been on the platform under 6 months and sells prepaid packages or memberships
 - d) Three or more disputes of the same reason code in 30 days
 **10.2** A referral does not change the case decision and is not mentioned to the merchant.

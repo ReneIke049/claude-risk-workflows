@@ -31,13 +31,13 @@ Built by **Rene Ike**, a Senior Risk Analyst with 9+ years in BSA/AML, KYC/KYB, 
 | [Account Transaction Review](account-transaction-review/) | Investigates a TM alert on a business account. A Python script profiles activity against expected (volume, rails, structuring, pass-through, counterparties, location, card authentication); Claude researches counterparties online and drafts the decision | Findings by SOP step, research log, typology assessment, decline/outreach/SAR recommendation and draft SAR narrative. 2 examples: a funnel account with structured cash (SAR), and an explained spike with a card-testing catch |
 | [Transaction Deep Dive](transaction-deep-dive/) | Reviews one transaction end to end: payment life cycle stage, payment chain, data fields, purpose, merchant research, location and card authentication (PIN, 3DS, AVS/CVV) | Release / decline / outreach / fraud referral / SAR input, with what can still be done on the rail. 3 examples: a held wire to decline, a compromised-card purchase, and a clean supplier wire |
 
-### Payments risk: disputes & portfolio monitoring
+### Payments risk: disputes & merchant monitoring
 | Workflow | What it does | Output |
 |---|---|---|
 | [Chargeback & Dispute Response](chargeback-dispute-response/) | Reviews a card chargeback for a merchant on a payments platform: reason code, evidence against what the code requires, fight-or-accept decision | Evidence matrix (Evidenced / Asserted only / Missing), Fight / Accept / Escalate recommendation with decision reason codes, draft rebuttal with exhibits, merchant prevention note and audit log. 3 examples: a medspa case to fight, a salon case to accept, and a Visa Compelling Evidence 3.0 case run against an SOP |
-| [Portfolio Risk Monitoring](portfolio-risk-monitoring/) | Monthly review of a merchant portfolio. A Python script calculates dispute, fraud, refund, approval, loss, growth and prepaid-exposure metrics against thresholds; Claude explains the patterns behind them | Leadership risk posture summary with emerging risks, recommended actions and owners, plus a metrics report with the math shown. 2 examples: sample thresholds, and a run against a monitoring policy with a portfolio limit breach |
+| [Merchant Risk Monitoring](merchant-risk-monitoring/) | Monthly review of a payments platform's merchants. A Python script calculates dispute, fraud, refund, approval, loss, growth and prepaid-exposure metrics against thresholds; Claude explains the patterns behind them | Leadership risk posture summary with emerging risks, recommended actions and owners, plus a metrics report with the math shown. 2 examples: sample thresholds, and a run against a monitoring policy with a portfolio limit breach |
 
-The two workflows connect: the dispute workflow decides each case on its own evidence and sends merchant-level warning signs (such as a spike in disputes) to portfolio monitoring as a Risk referral.
+The two workflows connect: the dispute workflow decides each case on its own evidence and sends merchant-level warning signs (such as a spike in disputes) to merchant risk monitoring as a Risk referral.
 
 ## Runs on your SOPs
 
@@ -53,7 +53,7 @@ See the [sample SOP](sample-sops/), a fictional B2B onboarding, EDD and ongoing 
 
 The payments workflows have their own fictional sample procedures, mapped to public Visa and Mastercard rules:
 - [Card Dispute Management SOP](chargeback-dispute-response/sop/sample-disputes-sop.md): response timeframes, evidence by reason code, Visa Compelling Evidence 3.0, approval limits, health-data minimization and Risk referral triggers. Example 3 of the dispute workflow runs against it.
-- [Merchant Portfolio Monitoring Policy](portfolio-risk-monitoring/policy/sample-monitoring-policy.md): Visa VAMP and Mastercard ECP obligations, internal thresholds below network levels, portfolio limits, required responses and approval authority. Example 2 of the portfolio workflow runs against it.
+- [Merchant Risk Monitoring Policy](merchant-risk-monitoring/policy/sample-monitoring-policy.md): Visa VAMP and Mastercard ECP obligations, internal thresholds below network levels, portfolio limits, required responses and approval authority. Example 2 of the merchant risk workflow runs against it.
 - [Transaction Monitoring & Investigations SOP](account-transaction-review/sop/sample-tm-investigations-sop.md): alert and single-transaction review steps, payment life cycles by rail (ACH, Fedwire, SWIFT, RTP/FedNow, card, cash), counterparty and merchant research rules, location and card authentication review, decline and customer outreach rules, and SAR deadlines. Both transaction workflows' examples run against it.
 
 ## Responsible AI: how these workflows stay defensible

@@ -1,0 +1,52 @@
+{
+  "_note": "Thresholds from the fictional Fernway Payments Merchant Risk Monitoring Policy PMP-001 v1.0, Section 3.1. Must match the policy table.",
+  "dispute_ratio_pct": {
+    "watch": 0.4,
+    "action": 0.75,
+    "direction": "above",
+    "min_count": 3
+  },
+  "fraud_dispute_ratio_pct": {
+    "watch": 0.4,
+    "action": 0.75,
+    "direction": "above",
+    "min_count": 3
+  },
+  "refund_rate_pct": {
+    "watch": 5.0,
+    "action": 10.0,
+    "direction": "above"
+  },
+  "approval_rate_pct": {
+    "watch": 90.0,
+    "action": 80.0,
+    "direction": "below"
+  },
+  "loss_rate_bps": {
+    "watch": 5.0,
+    "action": 15.0,
+    "direction": "above"
+  },
+  "volume_change_pct": {
+    "watch": 50.0,
+    "action": 100.0,
+    "direction": "abs"
+  },
+  "avg_ticket_change_pct": {
+    "watch": 40.0,
+    "action": 75.0,
+    "direction": "above"
+  },
+  "net_prepaid_exposure_pct": {
+    "watch": 40.0,
+    "action": 75.0,
+    "direction": "above"
+  },
+  "new_merchant_months": 6,
+  "network_reference": {
+    "visa_vamp_merchant_excessive_pct": 1.5,
+    "visa_vamp_min_monthly_count": 1500,
+    "mastercard_ecm_ratio_pct": 1.5,
+    "mastercard_ecm_min_count": 100
+  }
+}
