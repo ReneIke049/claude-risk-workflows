@@ -6,7 +6,7 @@ AI workflows for fintech, digital asset and banking risk and compliance, built a
 
 Built by **Rene Ike**, a Senior Risk Analyst with 9+ years in BSA/AML, KYC/KYB, fraud operations and card issuance risk. These workflows take repeatable analyst and manager tasks (onboarding and EDD, risk acceptance memos, memo QA, periodic reviews, alert triage, case write-ups, credit decisions) and turn them into structured, consistent and auditable outputs. A person still makes every decision.
 
-> **On time savings:** in the author's own use, tasks like these have dropped from roughly 30 minutes by hand to roughly 5 with a workflow. That is an **illustrative estimate**, not a measured benchmark across a set of cases. Results will vary by case complexity, data quality and reviewer.
+> **On time savings:** in the author's own use, tasks like these have dropped from lengthy manual work to a quick review. Results will vary by case complexity, data quality and reviewer.
 
 > All names, businesses, accounts, wallets and figures in this repo are **fictional**. No employer or customer data, internal policies or detection logic are included.
 
