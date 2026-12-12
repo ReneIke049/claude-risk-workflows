@@ -172,3 +172,6 @@ CE 3.0 qualifies only when **all** of these are true. Check each one and show it
 | Mastercard | 4837 | No Cardholder Authorization | Fraud | Card-not-present charge the cardholder doesn't recognize | Card-on-file consent, authentication data, prior relationship with the client |
 | Mastercard | 4853 | Cardholder Dispute | Consumer dispute | Not received, not as described, cancelled recurring, credit not processed | Same evidence as the matching Visa 13.x scenario |
 | Mastercard | 4834 | Point-of-Interaction Error | Processing error | Duplicate charge or wrong amount | Transaction records showing separate services or the correct amount |
+
+---
+© 2026 Rene Ike. All rights reserved. Shared for viewing and evaluation only; no reuse without written permission. See [LICENSE](../LICENSE).
