@@ -4,7 +4,7 @@
 
 **Approach:** The skill identifies the entity type and applies a playbook for it (fintechs and wallet apps, payment processors, banks, remittance companies, institutional investors, custodians, Web3 apps, corporates). It then walks Claude through a fixed review: input inventory, then existence and identity, ownership, business activity against restricted and prohibited lists, red flags, a risk rating and a recommendation. Missing data is called out instead of assumed, every finding is sourced, and the analyst signs off.
 
-**Time saved (illustrative estimate, not measured):** About 30 minutes down to about 5 per review. The analyst's time shifts from writing to checking.
+**Time saved:** Each onboarding file drops from lengthy manual work to a quick review. The analyst's time shifts from writing to checking.
 
 ## Risk ratings
 | Rating | Outcome |
