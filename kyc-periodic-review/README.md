@@ -4,7 +4,7 @@
 
 **Approach:** The skill has Claude follow a then-vs-now checklist aligned with the [sample SOP](../sample-sops/b2b-onboarding-edd-sop.md): legal existence, ownership and control persons, licensing and a licensing reality check, geoblocking, bank account, allowlisted wallet ownership and on-chain exposure, mint/redeem activity against the baseline, and the customer's compliance program, including nested services. It applies risk-based review cycles (yearly for High, 2–3 years for others) and trigger reviews such as mint/redeem spikes. It compares *then vs. now* across ownership, licenses, business model, activity and on-chain exposure, showing the math on every activity change. It checks each prior condition as Met / Not met / Not verifiable, re-rates the customer with reasons, refreshes the expected-activity profile, and keeps SAR history in an internal-only section.
 
-**Time saved (illustrative estimate, not measured):** About 30 minutes down to about 5 for the first draft, with a consistent structure across the review cycle.
+**Time saved:** The first draft drops from lengthy manual work to a quick review, with a consistent structure across the review cycle.
 
 ## Examples (fictional)
 | # | Customer | Trigger | Outcome | Files |
