@@ -26,7 +26,7 @@ The workflow turns one chargeback into a decision package a reviewer can approve
 - When a disputes SOP is provided, it replaces the sample defaults and every step is checked against it.
 
 ## Time saved
-In the author's own use, building a dispute package like this by hand takes roughly 30 minutes; with the workflow, review takes roughly 5. That is an illustrative estimate, not a measured benchmark.
+In the author's own use, building a dispute package like this has dropped from lengthy manual work to a quick review.
 
 ## Examples
 | Example | Scenario | Recommendation |
